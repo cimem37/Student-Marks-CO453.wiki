@@ -38,6 +38,19 @@ The grade scale :
 
 
 ### Results of Unit Testing
+Prediction (No amount over 100 will be accepted)
+![image](https://user-images.githubusercontent.com/76502749/225939332-175a852c-c869-4a45-a211-4259187500b7.png)
+Success
+
+Prediction ( No negative numerical value will be accepted )
+![image](https://user-images.githubusercontent.com/76502749/225940416-91aba703-be4b-44d6-9270-88c602cefc57.png)
+Success
+
+Prediction ( No random characted / non numerical will be accepted ) 
+![image](https://user-images.githubusercontent.com/76502749/225940956-9b44698c-2712-4c8d-8da1-813a41310031.png)
+success
+
+
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
