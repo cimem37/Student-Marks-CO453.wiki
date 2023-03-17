@@ -1,16 +1,7 @@
 # Student-Marks-CO453
 ## Description
-I have developed this registry for student's marks ( that takes a total of 10 ) application which converts all marks given in to the assigned based on scale grade .  The application is able to calculate statistics of median maximum and minimum input nature . 
-## Basic Features
-1. Output and display an application heading
-2. Input a single mark for each of at least 10 students
-3. Display a list of the students together with their mark and their grade
-## Advanced Features
-4. Calculate and display the mean mark, the minimum mark and the maximum mark
-5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
-## Outstanding Features
-6. A Mobile phone version of the App which can save, open and edit the student and their marks
-7. Add code to display the student grades as a pie chart.
+I have developed this registry for student's marks ( that takes a total of 10 ) application which converts all marks given in to the assigned based on scale grade .  The application is able to calculate statistics of median maximum and minimum input nature. 
+
 
 [Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
 
