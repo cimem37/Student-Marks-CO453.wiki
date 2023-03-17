@@ -1,11 +1,9 @@
 # Student-Marks-CO453
 ## Description
-I have developed this registry for student's marks ( that takes a total of 10 ) application which converts all marks given in to the assigned based on scale grade .  The application is able to calculate statistics of median maximum and minimum input nature. 
+I have developed this registry for student's marks ( that takes a total of 10 ) application which converts all marks given in to the assigned based on scale of grade .  The application is able to calculate statistics of median maximum and minimum input nature. 
 
 
-[Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
-
-[Adding a Google Chart to the Web Version](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
+#The grade scale :
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
