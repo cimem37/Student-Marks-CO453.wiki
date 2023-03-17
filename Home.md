@@ -41,8 +41,8 @@ The grade scale :
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement : I could have made an GUI
+2. Improvement : I could have made an mobile phone version of the App which can access /save / open / edit the student marks
+3. Improvement : I could have added code to display the student grades as a pie chart
+4. Extension : There could be an additional input to add extra students to the list 
+5. Extension : To assign Student ID's to the students next to the names
