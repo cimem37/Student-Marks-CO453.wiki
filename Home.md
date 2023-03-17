@@ -14,7 +14,7 @@ The grade scale :
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![image](https://user-images.githubusercontent.com/76502749/225923402-22235eb0-8a63-40cc-810a-69362c91c162.png)
 ### UML: Class Diagram 
 *to be inserted by the student*
 ## Testing
