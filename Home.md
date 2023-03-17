@@ -22,7 +22,20 @@ The grade scale :
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![image](https://user-images.githubusercontent.com/76502749/225934474-9272dbd9-9db8-447c-8ecf-633641123f91.png)
+
+![image](https://user-images.githubusercontent.com/76502749/225934789-22ddebda-5807-4aa5-9fab-ac0501f8c7e1.png)
+
+![image](https://user-images.githubusercontent.com/76502749/225935040-b9d89575-9d64-4c34-b017-ae97713e1ad1.png)
+
+![image](https://user-images.githubusercontent.com/76502749/225935241-cb5852ac-e92c-4ae6-9c4b-37f7e3b89d0e.png)
+
+![image](https://user-images.githubusercontent.com/76502749/225935387-679c62f6-52fa-4616-9158-eb7f4bfc445b.png)
+
+![image](https://user-images.githubusercontent.com/76502749/225935607-e9a9106a-0107-4f9b-9e87-2166e5dacc3c.png)
+
+
+
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
