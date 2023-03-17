@@ -3,7 +3,7 @@
 I have developed this registry for student's marks ( that takes a total of 10 ) application which converts all marks given in to the assigned based on scale of grade .  The application is able to calculate statistics of median maximum and minimum input nature. 
 
 
-##The grade scale 
+The grade scale :
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
